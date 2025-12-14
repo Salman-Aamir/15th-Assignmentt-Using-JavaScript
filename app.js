@@ -6,4 +6,5 @@ for(value=0; value<=10; value++)
     family = family + value;
 }
 
-console.log(family);``
+console.log(family);
+document.writeln(family);
